@@ -2,8 +2,8 @@
 Integrate schedule with bookify.com  
 https://app.bookafy.com/appointments/week_view_staff/charlesfinney
 
-##Escape Plan
-###Prerequisites to leaving New York  
+## Escape Plan
+### Prerequisites to leaving New York  
 Driver's license - Alex + Dean Rothman  
 Maybe gov benefits - lyle De Kaye ldekaye@parknh.com 718.474.6400 fax: 718.474.9669  
 Maybe programming certificates, meetups and conferences in New York  
