@@ -9,23 +9,25 @@ https://app.bookafy.com/appointments/week_view_staff/charlesfinney
 ## Crypto courses
 * [User-Stories-Applied](file:///C:/Users/Raleigh/Downloads/User-Stories-Applied-For-Agile-Software-Development-.pdf)
 ### [pluralsight.com](https://www.pluralsight.com)
-#### Linux Command Line Interface (CLI) Fundamentals
-https://app.pluralsight.com/player?course=linux-cli-fundamentals&author=andrew-mallett&name=linux-cli-fundamentals-m1&clip=0
+#### [Linux Command Line Interface (CLI) Fundamentals](https://app.pluralsight.com/player?course=linux-cli-fundamentals&author=andrew-mallett&name=linux-cli-fundamentals-m1&clip=0)
 
-#### [Udemy.com Ethereum and Solidity](
 
-#### [CryptoZombies](https://github.com/charlesfinney/cryptozombies/wiki/Crypto_Zombie-course-notes)
+### [Udemy.com Ethereum and Solidity](https://www.udemy.com/ethereum-and-solidity-the-complete-developers-guide/learn/v4/t/lecture/9020488?start=90)
+
+### [CryptoZombies](https://github.com/charlesfinney/cryptozombies/wiki/Crypto_Zombie-course-notes)
 
 
 
 ## Finney Website
 Grokking Solidity
-* [ultimate_we_framework](https://github.com/charlesfinney/ultimate_web_framework/new/master?readme=1)HTML5 & CSS3 Template 
-Personal site 
-Project overview and Project page
+* [ultimate_we_framework](https://github.com/charlesfinney/ultimate_web_framework/new/master?readme=1)  
+HTML5 & CSS3 Template 
+* [Personal site] 
+* [Project overview template]
+* [and Project page template]
 
 ##Projects 
-### Go east guide 
+### [Go east guide: Ukraine](https://github.com/charlesfinney/go_east_guides)
 ### Sprachspiel - Create Github with tim
 
 
