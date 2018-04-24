@@ -8,60 +8,31 @@ Driver's license - Alex + Dean Rothman
 Maybe gov benefits - lyle De Kaye ldekaye@parknh.com 718.474.6400 fax: 718.474.9669  
 Maybe programming certificates, meetups and conferences in New York  
 
-###Job skills and entrepreneurial ventures
+### Job skills and entrepreneurial ventures
 
-###Destinations 
-####Germany 
-####Berlin
-####Vienna
-####Ukraine
+### Destinations 
+#### Germany 
+#### Berlin
+#### Vienna
+#### Ukraine
 Kiev Vagabond Cafe  
 
-####China
+#### China
 Damien
 
-####New Orleans
+#### New Orleans
 Greg & D
 
-####Houston, Texas
+#### Houston, Texas
 Don & Sid
 http://houstonroboticsclub.com/
-####Montana Conner, MT
+#### Montana Conner, MT
 Phil & Linda Teakell 
-####New Mexico ABQ/Santa Fe
+#### New Mexico ABQ/Santa Fe
 Lisa ​&​ Dan de Wolf  
 lisa@ent123.com  
 505.450.3898  
 
  
 
-
-##Crypto courses
-###[pluralsight.com](https://www.pluralsight.com)
-####Linux Command Line Interface (CLI) Fundamentals
-https://app.pluralsight.com/player?course=linux-cli-fundamentals&author=andrew-mallett&name=linux-cli-fundamentals-m1&clip=0
-
-####Udemy Solidity
-Ethereum and Solidity: The Complete Developer's guide
-
-####CryptoZombies
-https://cryptozombies.io/en/lesson/1/chapter/1
-
-
-##Finney Website
-Grokking Solidity
-Template 
-Personal site 
-Project overview and Project page
-
-##Projects 
-###Go east guide 
-###Sprachspiel - Create Github with tim
-
-
-
-##Friends
-
-Level 3, 3 Vernon Street, Auckland 1010, New Zealand
-contact@bravenewcoin.com
 
