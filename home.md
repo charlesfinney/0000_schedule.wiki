@@ -1,6 +1,7 @@
 
-Integrate schedule with bookify.com  
-https://app.bookafy.com/appointments/week_view_staff/charlesfinney
+houskeeping  
+* Integrate schedule with bookify.com  
+** https://app.bookafy.com/appointments/week_view_staff/charlesfinney
 ## Crypto courses
 ### [pluralsight.com](https://www.pluralsight.com)
 #### Linux Command Line Interface (CLI) Fundamentals
