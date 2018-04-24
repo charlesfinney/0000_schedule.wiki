@@ -1,12 +1,13 @@
 housekeeping  
-* Integrate schedule with bookify.com  
+* Integrate this schedule with bookify.com  
 https://app.bookafy.com/appointments/week_view_staff/charlesfinney
 * brave browser wallet 
 * [add github bio from minds.com](https://github.com/settings/profile)
-
+* [build something similar for book notes](https://sivers.org/book/CowsPigsWarsWitches)
 ***
 
 ## Crypto courses
+* [User-Stories-Applied](file:///C:/Users/Raleigh/Downloads/User-Stories-Applied-For-Agile-Software-Development-.pdf)
 ### [pluralsight.com](https://www.pluralsight.com)
 #### Linux Command Line Interface (CLI) Fundamentals
 https://app.pluralsight.com/player?course=linux-cli-fundamentals&author=andrew-mallett&name=linux-cli-fundamentals-m1&clip=0
