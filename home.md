@@ -2,6 +2,7 @@ houskeeping
 * Integrate schedule with bookify.com  
 https://app.bookafy.com/appointments/week_view_staff/charlesfinney
 * brave browser wallet 
+* add github bio from minds.com
 
 ***
 
@@ -10,11 +11,10 @@ https://app.bookafy.com/appointments/week_view_staff/charlesfinney
 #### Linux Command Line Interface (CLI) Fundamentals
 https://app.pluralsight.com/player?course=linux-cli-fundamentals&author=andrew-mallett&name=linux-cli-fundamentals-m1&clip=0
 
-#### Udemy Solidity
-Ethereum and Solidity: The Complete Developer's guide
+#### [Udemy.com Ethereum and Solidity](
 
-#### CryptoZombies
-https://cryptozombies.io/en/lesson/1/chapter/1
+#### [CryptoZombies](https://github.com/charlesfinney/cryptozombies/wiki/Crypto_Zombie-course-notes)
+
 
 
 ## Finney Website
