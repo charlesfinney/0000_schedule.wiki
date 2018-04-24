@@ -2,7 +2,7 @@ housekeeping
 * Integrate schedule with bookify.com  
 https://app.bookafy.com/appointments/week_view_staff/charlesfinney
 * brave browser wallet 
-* add github bio from minds.com
+* [add github bio from minds.com](https://github.com/settings/profile)
 
 ***
 
