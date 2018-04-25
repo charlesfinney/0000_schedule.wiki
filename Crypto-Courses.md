@@ -1,6 +1,6 @@
 ## Crypto courses
 ### [pluralsight.com](https://www.pluralsight.com)
-#### Linux Command Line Interface (CLI) Fundamentals
+#### [Command Line fundamentals](https://github.com/charlesfinney/linux_course/wiki/Command-Line-fundamentals/)
 https://app.pluralsight.com/player?course=linux-cli-fundamentals&author=andrew-mallett&name=linux-cli-fundamentals-m1&clip=0
 
 #### Udemy Solidity
