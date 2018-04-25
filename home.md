@@ -5,6 +5,8 @@ https://app.bookafy.com/appointments/week_view_staff/charlesfinney
 * [add github bio from minds.com](https://github.com/settings/profile)
 * [build something similar for book notes](https://sivers.org/book/CowsPigsWarsWitches)
 * [hook up Evan's Alexa to google phone & TV](https://www.howtogeek.com/256707/the-best-third-party-alexa-skills-on-the-amazon-echo/?tag=823814-20)
+* [laissez-passer.visualstudio.com](https://laissez-passer.visualstudio.com/_projects)
+* [patreon.com/evanyou](https://www.patreon.com/evanyou)
 ***
 
 ## Crypto courses
