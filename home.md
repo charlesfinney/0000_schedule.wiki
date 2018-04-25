@@ -7,6 +7,9 @@ https://app.bookafy.com/appointments/week_view_staff/charlesfinney
 * [hook up Evan's Alexa to google phone & TV](https://www.howtogeek.com/256707/the-best-third-party-alexa-skills-on-the-amazon-echo/?tag=823814-20)
 * [laissez-passer.visualstudio.com](https://laissez-passer.visualstudio.com/_projects)
 * [patreon.com/evanyou](https://www.patreon.com/evanyou)
+
+* Via [shapr.co app](http://www.shapr.co/)[https://www.linkedin.com/in/thomasacapone/](https://www.linkedin.com/in/thomasacapone/)  CEO of 
+  [http://nydla.org/](http://nydla.org/)
 ***
 
 ## Crypto courses
