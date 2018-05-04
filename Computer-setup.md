@@ -25,7 +25,7 @@ https://www.howtoforge.com/storing-files-directories-in-memory-with-tmpfs
 ## Malware Detection------------------------------------------------------------------------------------------
 https://www.howtoforge.com/tutorial/configure-clamav-to-scan-and-notify-virus-and-malware/
 https://www.howtoforge.com/tutorial/how-to-scan-linux-for-malware-and-rootkits/
-## Firewall---------------------------------------------------------------------------------------------------
+## Firewall
 ### IP Tables
 https://www.howtogeek.com/177621/the-beginners-guide-to-iptables-the-linux-firewall/
 https://www.booleanworld.com/depth-guide-iptables-linux-firewall/
@@ -33,7 +33,7 @@ https://www.digitalocean.com/community/tutorials/how-to-set-up-a-basic-iptables-
 https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-iptables-on-ubuntu-14-04
 ### UFW
 https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-ufw-on-ubuntu-14-04
-## Security Modules-------------------------------------------------------------------------------------------
+## Security Modules
 ### AppArmor
 https://help.ubuntu.com/lts/serverguide/apparmor.html
 https://wiki.archlinux.org/index.php/AppArmor
@@ -43,7 +43,7 @@ https://wiki.centos.org/HowTos/SELinux
 https://www.digitalocean.com/community/tutorials/an-introduction-to-selinux-on-centos-7-part-1-basic-concepts
 https://www.digitalocean.com/community/tutorials/an-introduction-to-selinux-on-centos-7-part-2-files-and-processes
 https://www.digitalocean.com/community/tutorials/an-introduction-to-selinux-on-centos-7-part-3-users
-## Miscellaneous---------------------------------------------------------------------------------------------
+## Miscellaneous
 ### Disable USB Storage
 https://www.cyberciti.biz/faq/linux-disable-modprobe-loading-of-usb-storage-driver/  
 sudo echo -e "blacklist uas\nblacklist usb_storage" > /etc/modprobe.d/blacklist_usbdrive.conf  
