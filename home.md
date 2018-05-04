@@ -52,6 +52,7 @@ Maybe gov benefits - lyle De Kaye ldekaye@parknh.com 718.474.6400 fax: 718.474.9
 Maybe programming certificates, meetups and conferences in New York  
 
 ### Job skills and entrepreneurial ventures
+https://think-lab.github.io/about/jobs/
 
 ### Destinations 
 #### Germany 
