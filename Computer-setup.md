@@ -1,12 +1,12 @@
 # checklist for security hardening.
 
 ## BIOS
-Coreboot
-https://www.coreboot.org/Build_HOWTO
-Libreboot Hardware Support and Set Up
-https://libreboot.org/docs/install
-Pre Compiled Libreboot ROMS
-https://mirror.math.princeton.edu/pub/libreboot/
+### Coreboot
+* https://www.coreboot.org/Build_HOWTO
+* Libreboot Hardware Support and Set Up
+* https://libreboot.org/docs/install
+### Pre Compiled Libreboot ROMS
+* https://mirror.math.princeton.edu/pub/libreboot/
 ## VPN
 ### VPN Reviews
 https://www.pcmag.com/article2/0,2817,2403388,00.asp
