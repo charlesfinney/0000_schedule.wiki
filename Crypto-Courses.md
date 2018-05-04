@@ -16,7 +16,7 @@ Template
 Personal site 
 Project overview and Project page
 
-##Projects 
+## Projects 
 ### Go east guide 
 ### Sprachspiel - Create Github with tim
 
