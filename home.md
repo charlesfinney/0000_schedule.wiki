@@ -1,4 +1,22 @@
-housekeeping  
+### housekeeping
+* [Exploring Ethereum with Web3 Tutorial](https://youtu.be/pXRk0VnNx7o) from [www.techmaker.tv/](https://www.techmaker.tv/)
+* [web3j Quickstart](https://web3j.readthedocs.io/en/latest/quickstart.html)
+* [web3js github](https://github.com/web3j/sample-project-gradle)
+
+* [Computer Tutorial](https://www.ahuka.com/?page_id=2)
+* [The Mathematics of Memes](https://dzone.com/articles/classification-from-scratch-part-1-of-8-logistic-r)
+* [fbs tutorial](https://github.com/mherrmann/fbs-tutorial)
+* [Jeff’s Personal Website](http://jeff.grid-games.com/)
+* [Propertarianism ~ The Philosophy of Western Civilization in Scientific Terms](https://propertarianism.com/)
+* [Awesome Blockchains](https://github.com/openblockchains/awesome-blockchains)
+* [BlockJane - Flexible blockchain framework & crypto links](https://github.com/yurivin/java-blockchain-blockjane-framework-library/blob/master/README.md)
+* [Crypto Miso](https://cryptomiso.com/#)
+* [De-Google Yourself with NextCloud (also CPanel Intro)](https://youtu.be/6Nwt4hmVYBY)
+* [Nextcloud Markdown Editor](https://github.com/icewind1991/files_markdown)
+* [Building an app?](https://hackernoon.com/building-an-app-do-these-things-a000d99bd6e9)
+* [graph-databases-neo4j](https://www.pluralsight.com/courses/graph-databases-neo4j-introduction)
+* [Sketching up the frames of your app](https://codingsans.com/blog/mockup-tools) 
+* [EzeeLinux Show 18.7 | The Linux Filesystem Demystified](https://youtu.be/0HdxZorHh98)  
 * Integrate this schedule with bookify.com  
 https://app.bookafy.com/appointments/week_view_staff/charlesfinney
 * brave browser wallet 
